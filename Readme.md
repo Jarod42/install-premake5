@@ -7,14 +7,14 @@ Install [premake5](https://premake.github.io/) for your workflow.
 ### Inputs
 
 ```yaml
-- uses: Jarod42/install-premake5@v6
+- uses: Jarod42/install-premake5@v7
   with:
     # Alternative premake fork repository to use
     # Optional. Default to 'premake/premake-core'
     repository:
 
     # The branch, tag or SHA to use
-    # Optional. Default to 'v5.0.0-beta7'
+    # Optional. Default to 'v5.0.0-beta8'
     ref:
 
     # Alternative temporary path where to checkout and build premake
@@ -35,10 +35,10 @@ runs-on: windows-latest
 
 steps:
 - name: Installing premake5
-  uses: Jarod42/install-premake5@v6
+  uses: Jarod42/install-premake5@v7
 
 - name: Checkout
-  uses: actions/checkout@v4
+  uses: actions/checkout@v6
 
 - name: run premake5
   run: premake5 vs2022 --to=solution/vs2022
@@ -58,10 +58,10 @@ runs-on: ubuntu-latest
 
 steps:
 - name: Installing premake5
-  uses: Jarod42/install-premake5@v6
+  uses: Jarod42/install-premake5@v7
 
 - name: Checkout
-  uses: actions/checkout@v4
+  uses: actions/checkout@v6
 
 - name: run premake5
   run: premake5 gmake --to=solution/gmake
@@ -78,10 +78,10 @@ runs-on: macos-latest
 
 steps:
 - name: Installing premake5
-  uses: Jarod42/install-premake5@v6
+  uses: Jarod42/install-premake5@v7
 
 - name: Checkout
-  uses: actions/checkout@v4
+  uses: actions/checkout@v6
 
 - name: run premake5
   run: premake5 xcode4 --to=solution/xcode4
@@ -98,12 +98,12 @@ runs-on: windows-2019
 
 steps:
 - name: Installing premake5
-  uses: Jarod42/install-premake5@v6
+  uses: Jarod42/install-premake5@v7
   with:
     msdev: 'vs2019'
     
 - name: Checkout
-  uses: actions/checkout@v4
+  uses: actions/checkout@v6
 
 - name: run premake5
   run: premake5 vs2022 --to=solution/vs2022
@@ -122,7 +122,7 @@ steps:
 ```yaml
 steps:
 - name: Installing premake5
-  uses: Jarod42/install-premake5@v6
+  uses: Jarod42/install-premake5@v7
   with:
     ref: 'master'
 ```
